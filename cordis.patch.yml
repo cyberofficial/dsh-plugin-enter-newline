@@ -1,0 +1,9 @@
+# Profile patch layer shipped by dsh-plugin-enter-newline: installing this
+# package as a profile dependency (it declares `dsh.bundle`) appends this
+# layer automatically, mounting the (trivial) host plugin. The row's `name`
+# is the package name so the client module host pairs it with this package's
+# `dsh.client` browser bundle — the checkbox and the Enter remap both live in
+# the browser half; the host half exists only to make the row exist.
+- insert:
+    - id: plugin-enter-newline
+      name: dsh-plugin-enter-newline

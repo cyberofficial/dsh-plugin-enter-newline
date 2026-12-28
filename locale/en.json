@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Enter for new line",
+    "description": "Adds a \"Press enter for new line\" checkbox to the chat composer. While checked, Enter inserts a line break in the input instead of sending the message; Ctrl+Enter (Cmd+Enter on macOS) still sends. The setting persists across sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}
